@@ -1,0 +1,8 @@
+---
+import Layout from '../layouts/Layout.astro';
+import AgeCalculator from '../components/AgeCalculator.tsx';
+---
+
+<Layout title="Gambling - Age Check" accent="#80c860" accentDark="#286818" accentText="#102008">
+	<AgeCalculator client:load requiredAge={18} productName="Gambling" accent="#80c860" accentDark="#286818" accentText="#102008" />
+</Layout>
